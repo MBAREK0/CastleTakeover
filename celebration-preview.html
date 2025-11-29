@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Victory Celebration Preview</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: rgba(255,255,255,0.95);
+            border-radius: 20px;
+            padding: 30px;
+            color: #333;
+        }
+        h1 {
+            text-align: center;
+            background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-size: 3em;
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+        .celebration-features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+        .feature-card {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+            transform: translateY(0);
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+        .feature-icon {
+            font-size: 3em;
+            margin-bottom: 10px;
+        }
+        .feature-title {
+            font-size: 1.4em;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .preview-box {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            margin: 20px 0;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .emoji-parade {
+            font-size: 2em;
+            animation: slide 3s infinite linear;
+            white-space: nowrap;
+            overflow: hidden;
+        }
+        @keyframes slide {
+            0% { transform: translateX(100%); }
+            100% { transform: translateX(-100%); }
+        }
+        .confetti-preview {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin: 20px 0;
+        }
+        .confetti-piece {
+            width: 20px;
+            height: 20px;
+            animation: fall 2s infinite;
+        }
+        @keyframes fall {
+            0% { 
+                transform: translateY(-20px) rotate(0deg);
+                opacity: 1;
+            }
+            100% { 
+                transform: translateY(100px) rotate(360deg);
+                opacity: 0;
+            }
+        }
+        .blue-confetti { background: #4169E1; animation-delay: 0s; }
+        .red-confetti { background: #DC143C; animation-delay: 0.3s; }
+        .gold-confetti { background: #FFD700; animation-delay: 0.6s; }
+        .pink-confetti { background: #FF69B4; animation-delay: 0.9s; }
+        .cyan-confetti { background: #00CED1; animation-delay: 1.2s; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🏆 VICTORY CELEBRATION 🏆</h1>
+        
+        <div class="preview-box">
+            <h2>When You Win, Experience:</h2>
+            <div class="emoji-parade">
+                🎉 🎊 👏 🥳 🎈 🎆 ✨ 🌟 💫 🎯 🏅 🙌 🎉 🎊 👏 🥳 🎈 🎆
+            </div>
+        </div>
+
+        <div class="celebration-features">
+            <div class="feature-card">
+                <div class="feature-icon">🎆</div>
+                <div class="feature-title">Fireworks Burst</div>
+                <p>Explosive star-shaped particles burst from the center</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">🎊</div>
+                <div class="feature-title">Confetti Rain</div>
+                <p>150+ colorful particles fall from the sky in team colors</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">🏆</div>
+                <div class="feature-title">Trophy Animation</div>
+                <p>Pulsing golden trophy with glowing effects</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">👏</div>
+                <div class="feature-title">Applause Circle</div>
+                <p>12 rotating emojis celebrate around the victory message</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">🌈</div>
+                <div class="feature-title">Rainbow Background</div>
+                <p>Background cycles through celebration colors</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">✨</div>
+                <div class="feature-title">Particle Effects</div>
+                <p>Stars, squares, and circles with physics animation</p>
+            </div>
+        </div>
+
+        <div class="preview-box">
+            <h3>Confetti Preview</h3>
+            <div class="confetti-preview">
+                <div class="confetti-piece blue-confetti"></div>
+                <div class="confetti-piece red-confetti"></div>
+                <div class="confetti-piece gold-confetti"></div>
+                <div class="confetti-piece pink-confetti"></div>
+                <div class="confetti-piece cyan-confetti"></div>
+            </div>
+        </div>
+
+        <div class="preview-box">
+            <h3>🎮 Celebration Features</h3>
+            <ul style="text-align: left; max-width: 600px; margin: 0 auto;">
+                <li><strong>Team Colors:</strong> Blue winners get blue-themed confetti, Red winners get red-themed</li>
+                <li><strong>Duration:</strong> Celebration continues for ~5 seconds with new effects</li>
+                <li><strong>Physics:</strong> Realistic gravity and rotation on all particles</li>
+                <li><strong>Layered Effects:</strong> Multiple glow layers for depth</li>
+                <li><strong>Periodic Fireworks:</strong> New bursts every second</li>
+                <li><strong>Animated Text:</strong> Winner text pulses and rotates slightly</li>
+                <li><strong>Victory Sound:</strong> Visual "applause" with emoji feedback</li>
+            </ul>
+        </div>
+
+        <div style="text-align: center; margin-top: 30px; font-size: 1.2em;">
+            <p><strong>Try winning the game to see the full celebration!</strong></p>
+            <p style="font-size: 2em;">🎯 🏆 🎉</p>
+        </div>
+    </div>
+</body>
+</html>

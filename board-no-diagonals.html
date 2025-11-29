@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Board Structure - No Diagonals</title>
+    <style>
+        body { 
+            font-family: Arial;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: rgba(255,255,255,0.95);
+            border-radius: 20px;
+            padding: 30px;
+            color: #333;
+        }
+        h1 {
+            text-align: center;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .board-visual {
+            font-family: monospace;
+            font-size: 26px;
+            line-height: 1.5;
+            text-align: center;
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            margin: 20px 0;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+        .red { color: #DC143C; font-weight: bold; }
+        .blue { color: #4169E1; font-weight: bold; }
+        .bridge { 
+            color: #9932CC; 
+            font-weight: bold; 
+            background: #f0e6ff;
+            padding: 2px 5px;
+            border-radius: 3px;
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+        .feature {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid #9932CC;
+        }
+        .movement-example {
+            background: #fffacd;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+        .grid-line { color: #888; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎮 Castle Takeover - Clean Grid Edition</h1>
+        
+        <div class="board-visual">
+<span class="red">●━━━●━━━●</span>  ← Red starts here
+<span class="grid-line">┃   ┃   ┃</span>    
+<span class="grid-line">┃   ┃   ┃</span>    Top Square
+<span class="grid-line">┃   ┃   ┃</span>    (No diagonals)
+<span class="red">●━━━●━━━●</span>    
+<span class="bridge">┃   ┃   ┃</span>  ← <span class="bridge">3 BRIDGES</span>
+<span class="blue">●━━━●━━━●</span>    
+<span class="grid-line">┃   ┃   ┃</span>    
+<span class="grid-line">┃   ┃   ┃</span>    Bottom Square
+<span class="grid-line">┃   ┃   ┃</span>    (No diagonals)
+<span class="blue">●━━━●━━━●</span>  ← Blue starts here
+        </div>
+
+        <div class="movement-example">
+            <h3>📍 Movement Pattern:</h3>
+            <div style="text-align: center; font-size: 20px; font-family: monospace;">
+                <div style="margin: 20px;">
+                    <strong>From any position, you can move:</strong><br><br>
+                    <span style="font-size: 30px;">
+                        &nbsp;&nbsp;↑&nbsp;&nbsp;<br>
+                        ←&nbsp;●&nbsp;→<br>
+                        &nbsp;&nbsp;↓&nbsp;&nbsp;
+                    </span><br><br>
+                    <em>One step in 4 directions (no diagonals)</em>
+                </div>
+            </div>
+        </div>
+
+        <div class="features">
+            <div class="feature">
+                <h3>➕ Movement</h3>
+                <p>Pieces move one step horizontally OR vertically (like a rook moving one square)</p>
+            </div>
+            <div class="feature">
+                <h3>🌉 3 Bridges</h3>
+                <p>Three vertical connections between squares: left, middle, and right bridges</p>
+            </div>
+            <div class="feature">
+                <h3>🚫 No Diagonals</h3>
+                <p>Clean grid movement - no diagonal connections within squares</p>
+            </div>
+            <div class="feature">
+                <h3>🏆 Victory</h3>
+                <p>Win by moving ALL 3 pieces to opponent's starting row</p>
+            </div>
+        </div>
+
+        <div style="background: #e8f4fd; padding: 20px; border-radius: 10px;">
+            <h3>🎯 What Changed:</h3>
+            <ul>
+                <li><strong>Removed:</strong> All diagonal connections (the X patterns)</li>
+                <li><strong>Movement:</strong> Now only horizontal and vertical (4 directions instead of 8)</li>
+                <li><strong>Strategy:</strong> More chess-like with cleaner, grid-based movement</li>
+                <li><strong>Bridges:</strong> Still 3 bridges connecting the squares</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>

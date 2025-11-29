@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Game Test</title>
+    <style>
+        body { 
+            margin: 0; 
+            padding: 20px;
+            font-family: Arial;
+            background: #f0f0f0;
+        }
+        h2 {
+            color: #333;
+        }
+        .board-structure {
+            font-family: monospace;
+            font-size: 18px;
+            line-height: 1.5;
+            background: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+            white-space: pre;
+        }
+        .red { color: #DC143C; font-weight: bold; }
+        .blue { color: #4169E1; font-weight: bold; }
+        .bridge { color: #9932CC; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h2>Board Structure:</h2>
+    <div class="board-structure">
+<span class="red">●━━━●━━━●</span>  ← Red starts here (Top Square)
+┃ ╲ ┃ ╱ ┃    
+┃  ╳  ┃     King-like movement
+┃ ╱ ┃ ╲ ┃    (including diagonals)
+<span class="red">●━━━●━━━●</span>    
+    <span class="bridge">┃</span>        ← Single BRIDGE (only connection)
+<span class="blue">●━━━●━━━●</span>    
+┃ ╲ ┃ ╱ ┃    King-like movement
+┃  ╳  ┃     (including diagonals)
+┃ ╱ ┃ ╲ ┃    
+<span class="blue">●━━━●━━━●</span>  ← Blue starts here (Bottom Square)
+    </div>
+    
+    <h3>Key Features:</h3>
+    <ul>
+        <li>✅ Two separate squares</li>
+        <li>✅ Only ONE vertical connection (middle bridge)</li>
+        <li>✅ Pieces move like kings in chess (one step in any direction)</li>
+        <li>✅ Cannot move to occupied nodes</li>
+        <li>✅ Win by getting ALL 3 pieces to opponent's start</li>
+    </ul>
+</body>
+</html>

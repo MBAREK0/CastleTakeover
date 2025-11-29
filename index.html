@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Castle Takeover - Strategic Board Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Castle Takeover</h1>
+        <div class="instructions">
+            <p><span class="blue-text">Blue</span> moves pieces from bottom to top • <span class="red-text">Red</span> moves pieces from top to bottom</p>
+            <p>Pieces move one step horizontally or vertically • 3 bridges connect the squares</p>
+            <p>Win by getting ALL 3 pieces to opponent's starting positions!</p>
+        </div>
+        
+        <div class="game-info">
+            <div class="turn-indicator">
+                Current Turn: <span id="currentPlayer">Blue</span>
+            </div>
+            <button id="resetBtn" class="reset-btn">Reset Game</button>
+        </div>
+
+        <div class="board-container">
+            <canvas id="gameCanvas" width="600" height="700"></canvas>
+        </div>
+
+        <div class="status" id="gameStatus"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
